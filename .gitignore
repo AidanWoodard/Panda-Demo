@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# unusable assets and blender files (include .jsx, etc.)
+raw_assets/
+*.blend
+*.blend1
+*.blend2
+*.quit.blendx
+blender_files/
+.cache/
+
+# other asset files
+*.kra
+*.exr
+*.wav
+*.mp4
+
+# os shit
+Thumbs.db
+desktop.ini
+
